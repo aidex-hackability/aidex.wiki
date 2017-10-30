@@ -14,7 +14,7 @@ You will need for the following account before developing any Alexea Custom Skil
 - [Amazon Web Service (AWS)](https://aws.amazon.com/)
 
 ## Interaction Model
-A simple single turn interaction model will be used for the first prototype, and more complicated model will be incorporated as needed.
+A simple single turn stateless interaction model will be used for the first prototype, and more complicated model will be incorporated as needed.
 
 ### Intent Schema
 There we defines actions our users to be able to take.
