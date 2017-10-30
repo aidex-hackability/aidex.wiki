@@ -88,4 +88,15 @@ DriveIntent turn around
 DriveIntent reverse
 DriveIntent stop
 ```
+### Adding Custom Slot Types
+Here we are going to add some custom slots to make the dialogue more neutral.
+
+- System: Climate Control, Fan Control, Power Control, Light Control, Drive Control
+- FanLevel: 1, 2, 3
+- PowerSelector: 1, 2, 3, 4
+- LightLevel: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+- DriveDirection: left, right, reverse
+- DriveDegree: 10 degrees, 20 degrees, 30 degrees, 40 degrees, 50 degrees, 60 degrees, 70 degrees, 80 degrees, 90 degrees
+- DriveSpeed: 1, 2, 3
+
 
