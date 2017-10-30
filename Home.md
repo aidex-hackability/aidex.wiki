@@ -20,18 +20,79 @@ A simple single turn stateless interaction model will be used for the first prot
 There we defines actions our users to be able to take.
 
 ```javascript
-{"intents": [
-    {"intent": "SystemIntent", "slots":[{"name": "System", "type": "AIDEX_SYSTEM"}]},
-    {"intent": "ClimateIntent", "slots":[{"name": "City", "type": "AMAZON.US_CITY"}]},
-    {"intent": "FanIntent", "slots":[{"name":"FanLevel", "type":"AIDEX_FANLEVEL"}]},
-    {"intent", "PowerIntent", "slots":[{"name":"PowerSelector", "type":"AIDEX_POWERSELECTOR"}]},
-    {"intent", "LightIntent", "slots":[{"name":"LightLevel", "type":"AIDEX_LIGHTLEVEL"}]},
-    {"intent", "DriveIntent", "slots":[{"name":"DriveDirection", "type":"AIDEX_DRIVEDIRECTION"}]},
-    {"intent": "AMAZON.StopIntent"},
-    {"intent": "AMAZON.CancelIntent"},
-    {"intent": "AMAZON.StartOverIntent"},
-    {"intent": "AMAZON.HelpIntent"}
-    ]
+{
+  "intents": [
+    {
+      "slots": [
+        {
+          "name": "System",
+          "type": "AIDEX_SYSTEMS"
+        }
+      ],
+      "intent": "SystemIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "City",
+          "type": "AMAZON.US_CITY"
+        }
+      ],
+      "intent": "ClimateIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "FanLevel",
+          "type": "AIDEX_FAN_LEVELS"
+        }
+      ],
+      "intent": "FanIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "PowerSelector",
+          "type": "AIDEX_POWER_SELECTORS"
+        }
+      ],
+      "intent": "PowerIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "LightLevel",
+          "type": "AIDEX_LIGHT_LEVELS"
+        }
+      ],
+      "intent": "LightIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "DriveDirection",
+          "type": "AIDEX_DRIVE_DIRECTIONS"
+        },
+        {
+          "name": "DriveSpeed",
+          "type": "AIDEX_DRIVE_DIRECTIONS"
+        }
+      ],
+      "intent": "DriveIntent"
+    },
+    {
+      "intent": "AMAZON.StopIntent"
+    },
+    {
+      "intent": "AMAZON.CancelIntent"
+    },
+    {
+      "intent": "AMAZON.StartOverIntent"
+    },
+    {
+      "intent": "AMAZON.HelpIntent"
+    }
+  ]
 }
 ```
 
@@ -46,7 +107,6 @@ SystemIntent open {System}
 SystemIntent start {System}
 SystemIntent close {System}
 SystemIntent stop {System}
-
 ClimateIntent what is the room temperature set to
 ClimateIntent what is the weather
 ClimateIntent what is the outside weather
@@ -54,7 +114,6 @@ ClimateIntent what is the weather in {City}
 ClimateIntent temperature
 ClimateIntent {City} temperature
 ClimateIntent temperature {City}
-
 FanIntent is the fan on
 FanIntent is the fan off
 FanIntent what is the fan level
@@ -63,14 +122,12 @@ FanIntent fan off
 FanIntent turn the fan on
 FanIntent turn the fan off
 FanIntent set fan to level {FanLevel}
-
 PowerIntent is power {PowerSelector} on
 PowerIntent is power {PowerSelector} off
 PowerIntent power status
 PowerIntent what is the power status
 PowerIntent turn the power {PowerSelector} on
 PowerIntent turn the power {PowerSelector} off
-
 LightIntent is light on
 LightIntent is light off
 LightIntent light status
@@ -78,11 +135,10 @@ LightIntent what is the light status
 LightIntent turn the light on
 LightIntent turn the light off
 LightIntent set light to level {LightLevel}
-
 DriveIntent stop the drive
 DriveIntent start the drive
 DriveIntent what is the drive speed
-DriveIntent go {DriveDirection} by {DriveDegree}
+DriveIntent go {DriveDirection} by {DriveSpeed}
 DriveIntent set drive speed {DriveSpeed}
 DriveIntent turn around
 DriveIntent reverse
