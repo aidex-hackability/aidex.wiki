@@ -5,9 +5,68 @@ We are developing a voice control interface for the [AIDex](https://github.com/a
 
 We will be building a simple prototype based on the *Alexea Skill Kit (ASK)* using the [Nodejs SDK](https://github.com/alexa/alexa-skills-kit-sdk-for-nodejs). The [Hello World Custom Skill](https://github.com/alexa/skill-sample-nodejs-hello-world) will be used as the foundation.
 
+For basic step-by-step instruction on how to built and test a custom skill, this [tutorial](https://github.com/alexa/skill-sample-nodejs-quiz-game) is an excellent starting point.
+
 ## Basics
 
 You will need for the following account before developing any Alexea Custom Skills:
 - [Amazon Development Portal](https://developer.amazon.com/edw/home.html#/)
 - [Amazon Web Service (AWS)](https://aws.amazon.com/)
 
+## Interaction Model
+A simple single turn interaction model will be used for the first prototype, and more complicated model will be incorporated as needed.
+
+### Utterances and Intents
+Here is the preliminary Utterance/Intent set for the prototype.
+
+```
+SystemIntent {System}
+SystemIntent control {System}
+SystemIntent activate {System}
+SystemIntent open {System}
+SystemIntent start {System}
+SystemIntent close {System}
+SystemIntent stop {System}
+
+ClimateIntent what is the room temperature set to
+ClimateIntent what is the weather
+ClimateIntent what is the outside weather
+ClimateIntent what is the weather in {City}
+ClimateIntent temperature
+ClimateIntent {City} temperature
+ClimateIntent temperature {City}
+
+FanIntent is the fan on
+FanIntent is the fan off
+FanIntent what is the fan level
+FanIntent fan on
+FanIntent fan off
+FanIntent turn the fan on
+FanIntent turn the fan off
+FanIntent set fan to level {FanLevel}
+
+PowerIntent is power {PowerSelector} on
+PowerIntent is power {PowerSelector} off
+PowerIntent power status
+PowerIntent what is the power status
+PowerIntent turn the power {PowerSelector} on
+PowerIntent turn the power {PowerSelector} off
+
+LightIntent is light on
+LightIntent is light off
+LightIntent light status
+LightIntent what is the light status
+LightIntent turn the light on
+LightIntent turn the light off
+LightIntent set light to level {LightLevel}
+
+DriveIntent stop the drive
+DriveIntent start the drive
+DriveIntent what is the drive speed
+DriveIntent go {DriveDirection} by {DriveDegree}
+DriveIntent set drive speed {DriveSpeed}
+DriveIntent turn around
+DriveIntent reverse
+DriveIntent stop
+
+```
