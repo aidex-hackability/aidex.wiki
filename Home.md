@@ -74,8 +74,12 @@ There we defines actions our users to be able to take.
           "type": "AIDEX_DRIVE_DIRECTIONS"
         },
         {
+          "name": "DriveDegree",
+          "type": "AIDEX_DRIVE_DEGREES"
+        },
+        {
           "name": "DriveSpeed",
-          "type": "AIDEX_DRIVE_DIRECTIONS"
+          "type": "AIDEX_DRIVE_SPEEDS"         
         }
       ],
       "intent": "DriveIntent"
@@ -138,7 +142,7 @@ LightIntent set light to level {LightLevel}
 DriveIntent stop the drive
 DriveIntent start the drive
 DriveIntent what is the drive speed
-DriveIntent go {DriveDirection} by {DriveSpeed}
+DriveIntent go {DriveDirection} by {DriveDegrees}
 DriveIntent set drive speed {DriveSpeed}
 DriveIntent turn around
 DriveIntent reverse
