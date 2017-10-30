@@ -16,6 +16,25 @@ You will need for the following account before developing any Alexea Custom Skil
 ## Interaction Model
 A simple single turn interaction model will be used for the first prototype, and more complicated model will be incorporated as needed.
 
+### Intent Schema
+There we defines actions our users to be able to take.
+
+```javascript
+{"intents": [
+    {"intent": "SystemIntent", "slots":[{"name": "System", "type": "AIDEX_SYSTEM"}]},
+    {"intent": "ClimateIntent", "slots":[{"name": "City", "type": "AMAZON.US_CITY"}]},
+    {"intent": "FanIntent", "slots":[{"name":"FanLevel", "type":"AIDEX_FANLEVEL"}]},
+    {"intent", "PowerIntent", "slots":[{"name":"PowerSelector", "type":"AIDEX_POWERSELECTOR"}]},
+    {"intent", "LightIntent", "slots":[{"name":"LightLevel", "type":"AIDEX_LIGHTLEVEL"}]},
+    {"intent", "DriveIntent", "slots":[{"name":"DriveDirection", "type":"AIDEX_DRIVEDIRECTION"}]},
+    {"intent": "AMAZON.StopIntent"},
+    {"intent": "AMAZON.CancelIntent"},
+    {"intent": "AMAZON.StartOverIntent"},
+    {"intent": "AMAZON.HelpIntent"}
+    ]
+}
+```
+
 ### Utterances and Intents
 Here is the preliminary Utterance/Intent set for the prototype.
 
@@ -68,5 +87,5 @@ DriveIntent set drive speed {DriveSpeed}
 DriveIntent turn around
 DriveIntent reverse
 DriveIntent stop
-
 ```
+
