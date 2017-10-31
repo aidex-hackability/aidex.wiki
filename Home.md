@@ -38,34 +38,90 @@ There we defines actions our users to be able to take.
           "type": "AMAZON.US_CITY"
         }
       ],
-      "intent": "ClimateIntent"
+      "intent": "WeatherIntent"
     },
     {
       "slots": [
+        {
+          "name": "Temperature",
+          "type": "AMAZON.NUMBER"
+        }
+      ],
+      "intent": "ClimateControlIntent"
+    },
+    {
+      "intent": "ClimateStatusIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "Status",
+          "type": "AIDEX_STATUS"
+        },
         {
           "name": "FanLevel",
           "type": "AIDEX_FAN_LEVELS"
         }
       ],
-      "intent": "FanIntent"
+      "intent": "FanControlIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "Status",
+          "type": "AIDEX_STATUS"
+        }
+      ],
+      "intent": "FanStatusIntent"
     },
     {
       "slots": [
         {
           "name": "PowerSelector",
           "type": "AIDEX_POWER_SELECTORS"
+        },
+        {
+          "name": "Status",
+          "type": "AIDEX_STATUS"
         }
       ],
-      "intent": "PowerIntent"
+      "intent": "PowerStatusIntent"
     },
     {
       "slots": [
+        {
+          "name": "PowerSelector",
+          "type": "AIDEX_POWER_SELECTORS"
+        },
+        {
+          "name": "Status",
+          "type": "AIDEX_STATUS"
+        }
+      ],
+      "intent": "PowerControlIntent"
+    },
+    {
+      "slots": [
+        {
+          "name": "Status",
+          "type": "AIDEX_STATUS"
+        }
+      ],
+      "intent": "LightStatusIntent"
+    },
+   
+    {
+      "slots": [
+        {
+          "name": "Status",
+          "type": "AIDEX_STATUS"
+        },
         {
           "name": "LightLevel",
           "type": "AIDEX_LIGHT_LEVELS"
         }
       ],
-      "intent": "LightIntent"
+      "intent": "LightControlIntent"
     },
     {
       "slots": [
@@ -82,7 +138,10 @@ There we defines actions our users to be able to take.
           "type": "AIDEX_DRIVE_SPEEDS"         
         }
       ],
-      "intent": "DriveIntent"
+      "intent": "DriveControlIntent"
+    },
+    {
+      "intent": "DriveStatusIntent"
     },
     {
       "intent": "AMAZON.StopIntent"
@@ -103,7 +162,6 @@ There we defines actions our users to be able to take.
 ### Utterances and Intents
 Here is the preliminary Utterance/Intent set for the prototype.
 
-```
 SystemIntent {System}
 SystemIntent control {System}
 SystemIntent activate {System}
@@ -111,46 +169,52 @@ SystemIntent open {System}
 SystemIntent start {System}
 SystemIntent close {System}
 SystemIntent stop {System}
-ClimateIntent what is the room temperature set to
-ClimateIntent what is the weather
-ClimateIntent what is the outside weather
-ClimateIntent what is the weather in {City}
-ClimateIntent temperature
-ClimateIntent {City} temperature
-ClimateIntent temperature {City}
-FanIntent is the fan on
-FanIntent is the fan off
-FanIntent what is the fan level
-FanIntent fan on
-FanIntent fan off
-FanIntent turn the fan on
-FanIntent turn the fan off
-FanIntent set fan to level {FanLevel}
-PowerIntent is power {PowerSelector} on
-PowerIntent is power {PowerSelector} off
-PowerIntent power status
-PowerIntent what is the power status
-PowerIntent turn the power {PowerSelector} on
-PowerIntent turn the power {PowerSelector} off
-LightIntent is light on
-LightIntent is light off
-LightIntent light status
-LightIntent what is the light status
-LightIntent turn the light on
-LightIntent turn the light off
-LightIntent set light to level {LightLevel}
-DriveIntent stop the drive
-DriveIntent start the drive
-DriveIntent what is the drive speed
-DriveIntent go {DriveDirection} by {DriveDegrees}
-DriveIntent set drive speed {DriveSpeed}
-DriveIntent turn around
-DriveIntent reverse
-DriveIntent stop
+
+ClimateStatusIntent what is the room temperature
+ClimateStatusIntent temperature
+
+ClimateControlIntent set temperature to {Temperature}
+ClimateControlIntent set thermostat to {Temperature}
+ClimateControlIntent too cold
+ClimateControlIntent too warm
+
+WeatherIntent how is the weather
+WeatherIntent how is the weather in {City}
+WeatherIntent weather
+
+FanStatusIntent is the fan {Status}
+FanStatusIntent what is the fan level
+FanStatusIntent fan {Status}
+FanControlIntent turn the fan {Status}
+FanControlIntent set fan to level {FanLevel}
+
+PowerStatusIntent is power {PowerSelector} {Status}
+PowerStatusIntent power status
+PowerStatusIntent what is the power status
+PowerControlIntent turn the power {PowerSelector} {Status}
+PowerControlIntent turn the power {PowerSelector} {Status}
+
+LightStatusIntent is light {Status}
+LightStatusIntent light status
+LightStatusIntent what is the light status
+LightControlIntent turn the light {Status}
+LightControlIntent set light to level {LightLevel}
+
+DriveControlIntent stop the drive
+DriveControlIntent start the drive
+DriveControlIntent go {DriveDirection} {DriveDegree} {DriveSpeed}
+DriveControlIntent set drive speed {DriveSpeed}
+DriveControlIntent turn around
+DriveControlIntent reverse
+DriveControlIntent stop
+DriveStatusIntent what is the drive speed
+```
+
 ```
 ### Adding Custom Slot Types
 Here we are going to add some custom slots to make the dialogue more neutral.
 
+- AIDEX_STATUS: on, off, unknown
 - AIDEX_SYSTEMS: Climate Control, Fan Control, Power Control, Light Control, Drive Control
 - AIDEX_FAN_LEVELS: 1, 2, 3
 - AIDEX_POWER_SELECTORS: 1, 2, 3, 4
