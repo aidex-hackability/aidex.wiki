@@ -1,6 +1,4 @@
-# What is the difference between Alexa Service, Alexa Enabled Device, and Smart Home Device?
-
-First of all, what is Internet of Things (IoT)?
+## First of all, what is Internet of Things (IoT)?
 
 >The internet of things refers to the concept in which physical objects are connected to a network, provided them with an IP address for internet connectivity and thus enabling communication between these devices and related internet connected systems.
 [Base Techologies](https://www.2basetechnologies.com/internet-of-things)
