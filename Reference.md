@@ -1,0 +1,40 @@
+# Reference for AIDex Development
+
+## Simulator
+- [Echosim.io](https://echosim.io/)
+- [Reverb](https://reverb.ai/)
+
+## Amazon Resource
+- [Alexa Development](https://developer.amazon.com/alexa)
+- [Alexa Github](https://github.com/alexa)
+- [Alexa Voice Design Guide](https://developer.amazon.com/designing-for-voice/)
+- [Alexa Calling & Messaging](https://www.amazon.com/b?node=16713667011&ref_=pe_1840220_255361770_MP_AUCC_MX_HV_Sub_Fri_echo_crm_09.29_aug-calling-messaging)
+
+## Developer Blog
+- [Dig Deep - Code line by line](http://www.talkingtocomputers.com/category/digdeep/)
+- [Using Alexa Skills Kit and AWS IoT to Voice Control Connected Devices](https://developer.amazon.com/blogs/post/Tx3828JHC7O9GZ9/Using-Alexa-Skills-Kit-and-AWS-IoT-to-Voice-Control-Connected-Devices)
+
+## Belkin WeMo Emulator using Raspberry Pi
+- [Amazon Echo and Home Automation](http://www.makermusings.com/2015/07/13/amazon-echo-and-home-automation/)
+- [Virtual WeMo Code for Amazon Echo](http://www.makermusings.com/2015/07/18/virtual-wemo-code-for-amazon-echo/)
+- [fauxmo](https://pypi.python.org/pypi/fauxmo)
+
+## Raspberry Pi Related
+- [Raspbian Download](https://www.raspberrypi.org/downloads/)
+- [Setting up Raspbian (and DOOM!)](https://learn.sparkfun.com/tutorials/setting-up-raspbian-and-doom)
+- [IOT DIY Home Automation with Alexa and Raspberry Pi](https://www.youtube.com/watch?v=uS5dTx8vjq4&t=4s)
+- [Make "Alexa" Control ANYTHING!](https://www.youtube.com/watch?v=rikUkvyDRGg&t=234s)
+
+## Home Assistant
+- [Hass.io](https://home-assistant.io/hassio/)
+- [Github hassio](https://github.com/home-assistant/hassio)
+
+## Youtube Vid
+- [Absolutely no prior coding experience required!](http://dabblelab.teachable.com/)
+- [Dabble Lab Youtube Channel](https://www.youtube.com/dabblelab)
+- [Creating your first Amazon Alexa Skill in about 11-minutes](https://www.youtube.com/watch?v=kxdmkz9JWQA)
+- [Developing Alexa Skills - Hello, Alexa! (Part 1 of 6)](https://www.youtube.com/watch?v=QxgdPI1B7rg)
+- [Make HTTP / HTTPS GET Requests in an Alexa Skill in 16 minutes](https://www.youtube.com/watch?v=4Jdo85l1OI8)
+- [How to control your PC with Alexa](https://www.youtube.com/watch?v=OYO6LQHF_jE)
+- [Use amazon Alexa to turn on your pc and run programs](https://www.youtube.com/watch?v=FDg4GQIK2mk)
+- [Alexa Developers Youtube Channel](https://www.youtube.com/channel/UCbx0SPpWT6yB7_yY_ik7pmg)
