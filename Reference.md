@@ -5,6 +5,7 @@
 - [Reverb](https://reverb.ai/)
 
 ## Amazon Resource
+- [Alexa Blog](https://developer.amazon.com/blogs/alexa/)
 - [Alexa Development](https://developer.amazon.com/alexa)
 - [Alexa Github](https://github.com/alexa)
 - [Alexa Voice Design Guide](https://developer.amazon.com/designing-for-voice/)
