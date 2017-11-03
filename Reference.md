@@ -25,6 +25,7 @@
 - [Setting up Raspbian (and DOOM!)](https://learn.sparkfun.com/tutorials/setting-up-raspbian-and-doom)
 - [IOT DIY Home Automation with Alexa and Raspberry Pi](https://www.youtube.com/watch?v=uS5dTx8vjq4&t=4s)
 - [Make "Alexa" Control ANYTHING!](https://www.youtube.com/watch?v=rikUkvyDRGg&t=234s)
+- [Installing Alexa Voice Service to Raspberry Pi](https://www.youtube.com/watch?v=frH9HaQTFL8)
 
 ## Home Assistant
 - [Hass.io](https://home-assistant.io/hassio/)
