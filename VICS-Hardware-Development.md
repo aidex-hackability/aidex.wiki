@@ -34,6 +34,22 @@ card 0: seeed2micvoicec [seeed-2mic-voicecard], device 0: bcm2835-i2s-wm8960-hif
 ```
 Depending on the system setup and/or configuration, the PiHAT voice card might be on *card 1* instead, if so, use *-Dhw:1* for *aplay* and *arecord* instead.
 
+Note that the the file *~/.asoundrc* should matches with the output from *aplay* and *arecord*. For example:
+```
+pi@raspberrypi:~ $ more .asoundrc
+pcm.!default {
+  type asym
+   playback.pcm {
+     type plug
+     slave.pcm "hw:0,0"
+   }
+   capture.pcm {
+     type plug
+     slave.pcm "hw:0,0"
+   }
+}
+```
+
 The default onboard 3.5mm jack might cause the *AVS* java sample app not outputting audio, so it is better to disable the default audio output before installing the AVS java sample app, as per [this](https://github.com/alexa/alexa-avs-sample-app/issues/533#issuecomment-279214813).
 
 - Open /boot/config.txt
