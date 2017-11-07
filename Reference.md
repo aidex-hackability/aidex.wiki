@@ -27,6 +27,12 @@
 - [Make "Alexa" Control ANYTHING!](https://www.youtube.com/watch?v=rikUkvyDRGg&t=234s)
 - [Installing Alexa Voice Service to Raspberry Pi](https://www.youtube.com/watch?v=frH9HaQTFL8)
 
+## ReSpeaker Mic Hat (2mic)
+- [ReSpeaker 2-Mics Pi HAT wiki](http://wiki.seeed.cc/ReSpeaker_2_Mics_Pi_HAT/)
+- [seeed-voicecard Raspbian driver](https://github.com/respeaker/seeed-voicecard)
+- [MIC HAT for Raspberry Pi (Alexa)](https://github.com/respeaker/mic_hat)
+- [Kitt-AI/snowboy](https://github.com/Kitt-AI/snowboy)
+
 ## Home Assistant
 - [Hass.io](https://home-assistant.io/hassio/)
 - [Github hassio](https://github.com/home-assistant/hassio)
