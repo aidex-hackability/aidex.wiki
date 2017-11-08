@@ -20,8 +20,6 @@
 - [Reverse Engineering the TP-Link HS110](https://www.softscheck.com/en/reverse-engineering-tp-link-hs110/)
 - [TP-Link Smart Home Binding](https://marketplace.eclipse.org/content/tp-link-smart-home-binding)
 - [New TP-Link Smart Home binding with Bulb, Plug and Switch Support](https://community.openhab.org/t/new-tp-link-smart-home-binding-with-bulb-plug-and-switch-support/34233)
-- [Welcome to the openHAB 2](http://docs.openhab.org/index.html)
-- [Amazon Alexa Smart Home skill for openHAB 2](https://github.com/openhab/openhab-alexa)
 
 ## Belkin WeMo Emulator using Raspberry Pi
 - [Amazon Echo and Home Automation](http://www.makermusings.com/2015/07/13/amazon-echo-and-home-automation/)
@@ -44,6 +42,10 @@
 ## Home Assistant
 - [Hass.io](https://home-assistant.io/hassio/)
 - [Github hassio](https://github.com/home-assistant/hassio)
+
+## openHAB 2
+- [Welcome to the openHAB 2](http://docs.openhab.org/index.html)
+- [Amazon Alexa Smart Home skill for openHAB 2](https://github.com/openhab/openhab-alexa)
 
 ## Youtube Vid
 - [Absolutely no prior coding experience required!](http://dabblelab.teachable.com/)
