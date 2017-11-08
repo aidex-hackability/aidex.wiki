@@ -15,6 +15,11 @@
 - [Dig Deep - Code line by line](http://www.talkingtocomputers.com/category/digdeep/)
 - [Using Alexa Skills Kit and AWS IoT to Voice Control Connected Devices](https://developer.amazon.com/blogs/post/Tx3828JHC7O9GZ9/Using-Alexa-Skills-Kit-and-AWS-IoT-to-Voice-Control-Connected-Devices)
 
+## TP-Link HS110
+- [Reverse Engineering the TP-Link HS110](https://www.softscheck.com/en/reverse-engineering-tp-link-hs110/)
+- [TP-Link Smart Home Binding](https://marketplace.eclipse.org/content/tp-link-smart-home-binding)
+- [New TP-Link Smart Home binding with Bulb, Plug and Switch Support](https://community.openhab.org/t/new-tp-link-smart-home-binding-with-bulb-plug-and-switch-support/34233)
+
 ## Belkin WeMo Emulator using Raspberry Pi
 - [Amazon Echo and Home Automation](http://www.makermusings.com/2015/07/13/amazon-echo-and-home-automation/)
 - [Virtual WeMo Code for Amazon Echo](http://www.makermusings.com/2015/07/18/virtual-wemo-code-for-amazon-echo/)
