@@ -32,6 +32,7 @@
 - [IOT DIY Home Automation with Alexa and Raspberry Pi](https://www.youtube.com/watch?v=uS5dTx8vjq4&t=4s)
 - [Make "Alexa" Control ANYTHING!](https://www.youtube.com/watch?v=rikUkvyDRGg&t=234s)
 - [Installing Alexa Voice Service to Raspberry Pi](https://www.youtube.com/watch?v=frH9HaQTFL8)
+- [How to Backup your Raspberry Pi SD Card](https://pimylifeup.com/backup-raspberry-pi)
 
 ## ReSpeaker Mic Hat (2mic)
 - [ReSpeaker 2-Mics Pi HAT wiki](http://wiki.seeed.cc/ReSpeaker_2_Mics_Pi_HAT/)
