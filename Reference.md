@@ -15,7 +15,8 @@
 - [Dig Deep - Code line by line](http://www.talkingtocomputers.com/category/digdeep/)
 - [Using Alexa Skills Kit and AWS IoT to Voice Control Connected Devices](https://developer.amazon.com/blogs/post/Tx3828JHC7O9GZ9/Using-Alexa-Skills-Kit-and-AWS-IoT-to-Voice-Control-Connected-Devices)
 
-## TP-Link HS110
+## TP-Link WiFi Protocols
+- [TP-Link Smart Home Protocol Command List](https://github.com/softScheck/tplink-smartplug/blob/master/tplink-smarthome-commands.txt)
 - [Reverse Engineering the TP-Link HS110](https://www.softscheck.com/en/reverse-engineering-tp-link-hs110/)
 - [TP-Link Smart Home Binding](https://marketplace.eclipse.org/content/tp-link-smart-home-binding)
 - [New TP-Link Smart Home binding with Bulb, Plug and Switch Support](https://community.openhab.org/t/new-tp-link-smart-home-binding-with-bulb-plug-and-switch-support/34233)
