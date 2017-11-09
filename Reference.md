@@ -38,7 +38,6 @@
 - [Installing Alexa Voice Service to Raspberry Pi](https://www.youtube.com/watch?v=frH9HaQTFL8)
 - [How to Backup your Raspberry Pi SD Card](https://pimylifeup.com/backup-raspberry-pi)
 - [WiringPi - SPI/I2C Github](https://github.com/WiringPi)
-- [Raspberry Pi SPI and I2C Tutorial](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial)
 
 ## Alexa Client - Python
 - [Python Alexa Voice Service App - avs](https://pypi.python.org/pypi/avs)
