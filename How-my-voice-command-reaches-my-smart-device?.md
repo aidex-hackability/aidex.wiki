@@ -1,5 +1,8 @@
 # How my voice command reaches my smart home device?
 
+*Update* 
+Please refer to this official Amazon developer youtube video [Build Voice-Enabled Devices with Amazon Alexa](https://www.youtube.com/watch?v=t58fUp15YB4&feature=youtu.be) for more detailed information.
+
 For definitions, please refer to this [wiki page](https://github.com/aidex-hackability/aidex/wiki/Alexa-Service,-Alexa-Enabled-Device,-and-Smart-Home-Device)
 
 Assuming your Alexa enabled device has discovered your smart home device. When you starts your, conversation, with your Alexa enabled device (e.g. Alexa, ...), the following happens.
