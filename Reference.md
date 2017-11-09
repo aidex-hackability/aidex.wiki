@@ -60,6 +60,9 @@
 - [Welcome to the openHAB 2](http://docs.openhab.org/index.html)
 - [Amazon Alexa Smart Home skill for openHAB 2](https://github.com/openhab/openhab-alexa)
 
+## HTTP/2
+- [Introduction to HTTP/2](https://developers.google.com/web/fundamentals/performance/http2/)
+
 ## Youtube Vid
 - [Absolutely no prior coding experience required!](http://dabblelab.teachable.com/)
 - [Dabble Lab Youtube Channel](https://www.youtube.com/dabblelab)
