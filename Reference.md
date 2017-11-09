@@ -43,7 +43,7 @@
 - [Python client for Amazon's Alexa Voice Service (AVS)](https://github.com/ewenchou/alexa-client)
 
 ## Alexa App - Nodejs
-- [alexa-app](https://www.npmjs.com/package/alexa-app#introduction)
+- [Framework for Alexa (Amazon Echo) apps using Node.js](https://github.com/alexa-js/alexa-app)
 
 ## ReSpeaker Mic Hat (2mic)
 - [ReSpeaker 2-Mics Pi HAT wiki](http://wiki.seeed.cc/ReSpeaker_2_Mics_Pi_HAT/)
