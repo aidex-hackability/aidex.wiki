@@ -42,6 +42,9 @@
 - [python implementation of alexa voice service app](https://github.com/respeaker/avs)
 - [Python client for Amazon's Alexa Voice Service (AVS)](https://github.com/ewenchou/alexa-client)
 
+## Alexa App - Nodejs
+- [alexa-app](https://www.npmjs.com/package/alexa-app#introduction)
+
 ## ReSpeaker Mic Hat (2mic)
 - [ReSpeaker 2-Mics Pi HAT wiki](http://wiki.seeed.cc/ReSpeaker_2_Mics_Pi_HAT/)
 - [seeed-voicecard Raspbian driver](https://github.com/respeaker/seeed-voicecard)
