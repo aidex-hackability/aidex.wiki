@@ -16,6 +16,7 @@
 - [Using Alexa Skills Kit and AWS IoT to Voice Control Connected Devices](https://developer.amazon.com/blogs/post/Tx3828JHC7O9GZ9/Using-Alexa-Skills-Kit-and-AWS-IoT-to-Voice-Control-Connected-Devices)
 
 ## TP-Link WiFi Protocols
+- [Hacking TP-Link Devices](https://www.troopers.de/downloads/troopers17/TR17_fgont_-iot_tp_link_hacking.pdf)
 - [TP-Link Smart Home Protocol Command List](https://github.com/softScheck/tplink-smartplug/blob/master/tplink-smarthome-commands.txt)
 - [Reverse Engineering the TP-Link HS110](https://www.softscheck.com/en/reverse-engineering-tp-link-hs110/)
 - [TP-Link Smart Home Binding](https://marketplace.eclipse.org/content/tp-link-smart-home-binding)
