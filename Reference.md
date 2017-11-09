@@ -37,6 +37,11 @@
 - [Installing Alexa Voice Service to Raspberry Pi](https://www.youtube.com/watch?v=frH9HaQTFL8)
 - [How to Backup your Raspberry Pi SD Card](https://pimylifeup.com/backup-raspberry-pi)
 
+## Alexa Client - Python
+- [Python Alexa Voice Service App - avs](https://pypi.python.org/pypi/avs)
+- [python implementation of alexa voice service app](https://github.com/respeaker/avs)
+- [Python client for Amazon's Alexa Voice Service (AVS)](https://github.com/ewenchou/alexa-client)
+
 ## ReSpeaker Mic Hat (2mic)
 - [ReSpeaker 2-Mics Pi HAT wiki](http://wiki.seeed.cc/ReSpeaker_2_Mics_Pi_HAT/)
 - [seeed-voicecard Raspbian driver](https://github.com/respeaker/seeed-voicecard)
