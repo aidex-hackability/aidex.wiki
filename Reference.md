@@ -12,6 +12,7 @@
 - [Alexa Calling & Messaging](https://www.amazon.com/b?node=16713667011&ref_=pe_1840220_255361770_MP_AUCC_MX_HV_Sub_Fri_echo_crm_09.29_aug-calling-messaging)
 - [Build Voice-Enabled Devices with Amazon Alexa](https://www.youtube.com/watch?v=t58fUp15YB4&feature=youtu.be)
 - [echo.amazon.com (Text output parsed by AVS)](https://alexa.amazon.com/spa/index.html#cards)
+- [AVS Parsed Text Output in JSON](https://pitangui.amazon.com/api/cards?limit=1) *NOTE*: limit=1 at the end of the url is number of cards to display/fetch. Change it to fit your application. See [this](https://forums.developer.amazon.com/questions/10996/can-alexa-voice-service-return-text-in-the-respons.html) for reference. 
 
 ## Developer Blog
 - [Dig Deep - Code line by line](http://www.talkingtocomputers.com/category/digdeep/)
