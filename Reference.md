@@ -54,6 +54,7 @@
 - [seeed-voicecard Raspbian driver](https://github.com/respeaker/seeed-voicecard)
 - [MIC HAT for Raspberry Pi (Alexa)](https://github.com/respeaker/mic_hat)
 - [Kitt-AI/snowboy](https://github.com/Kitt-AI/snowboy)
+- [Snowboy, a Customizable Hotword Detection Engine](http://docs.kitt.ai/snowboy/)
 
 ## Home Assistant
 - [Hass.io](https://home-assistant.io/hassio/)
