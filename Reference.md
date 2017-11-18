@@ -26,6 +26,7 @@
 - [New TP-Link Smart Home binding with Bulb, Plug and Switch Support](https://community.openhab.org/t/new-tp-link-smart-home-binding-with-bulb-plug-and-switch-support/34233)
 - [TP-Link NPM Package List](https://www.npmjs.com/browse/keyword/tplink)
 - [TP-Link WiFi SmartPlug Client and Wireshark Dissector](https://github.com/softScheck/tplink-smartplug)
+- [TP-Link Smarthome WiFi API in nodejs](https://github.com/plasticrake/tplink-smarthome-api) Test!
 
 ## Belkin WeMo Emulator using Raspberry Pi
 - [Amazon Echo and Home Automation](http://www.makermusings.com/2015/07/13/amazon-echo-and-home-automation/)
